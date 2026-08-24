@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Browser</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Book Browser</h1>
+    <p>Find your next great read.</p>
+  </header>
+
+  <main>
+
+    <section class="controls">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search books by title..."
+      >
+
+      <select id="genreFilter">
+        <option value="all">All Genres</option>
+        <option value="Fiction">Fiction</option>
+        <option value="Mystery">Mystery</option>
+        <option value="Fantasy">Fantasy</option>
+        <option value="Technology">Technology</option>
+      </select>
+    </section>
+
+    <section id="bookList" class="book-list">
+      <!-- JavaScript will place the books here -->
+    </section>
+
+    <section id="bookDetails" class="book-details">
+      <h2>Book Details</h2>
+      <p>Click a book to view more information.</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
